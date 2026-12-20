@@ -1,0 +1,95 @@
+@if (pageKey === 'home') {
+  <section class="home-hero">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <p class="eyebrow eyebrow-light"><span></span> UNITED ORGANIZATION FOR GLOBAL DEVELOPMENT AND INNOVATION</p>
+        <h1>Gemeinsam Zukunft<br><em>gestalten.</em></h1>
+        <p class="hero-lead">Wir verbinden Menschen, Wissen und Ideen. Für eine Gesellschaft, in der Entwicklung allen offensteht und Innovation dem Gemeinwohl dient.</p>
+        <div class="hero-actions">
+          <a class="button button-accent" routerLink="/ueber-uns">Glodin United kennenlernen <span aria-hidden="true">↗</span></a>
+          <a class="text-link text-link-light" routerLink="/projekte">Unsere Arbeitsfelder <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstrakte grafische Darstellung vernetzter Zusammenarbeit">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit-core"><span>G</span></div>
+        <span class="orbit-node node-one"></span><span class="orbit-node node-two"></span><span class="orbit-node node-three"></span>
+        <div class="visual-caption"><span>01 / 04</span><span>WISSEN · MENSCHEN · IDEEN</span></div>
+      </div>
+    </div>
+    <div class="hero-bottom-line"><div class="container"><span>Bildung</span><i></i><span>Forschung</span><i></i><span>Entwicklung</span><i></i><span>Innovation</span></div></div>
+  </section>
+
+  <section class="intro-section section-space">
+    <div class="container intro-grid">
+      <div><p class="eyebrow">WER WIR SIND</p><h2>Eine Organisation.<br><em>Viele Möglichkeiten.</em></h2></div>
+      <div class="intro-body"><p class="lead-text">Glodin United ist eine gemeinwohlorientierte Organisation in Gründung. Wir schaffen Strukturen, in denen Menschen ihre Fähigkeiten einbringen, Wissen teilen und gemeinsam an Lösungen arbeiten können.</p><a class="text-link" routerLink="/ueber-uns">Mehr über unsere Organisation <span>→</span></a></div>
+    </div>
+  </section>
+
+  <section class="fields-section section-space">
+    <div class="container">
+      <div class="section-heading"><div><p class="eyebrow">WAS UNS ANTREIBT</p><h2>Entwicklung braucht<br><em>Zusammenarbeit.</em></h2></div><p>Wir setzen auf fachübergreifende Zusammenarbeit und auf Vorhaben, die einen konkreten gesellschaftlichen Beitrag leisten.</p></div>
+      <div class="field-grid">
+        <a class="field-card" routerLink="/bildung-forschung"><span class="field-number">01</span><span class="field-icon">↗</span><h3>Bildung</h3><p>Wissen zugänglich machen und Menschen in ihrer Entwicklung stärken.</p><span class="card-arrow">Mehr erfahren ↗</span></a>
+        <a class="field-card" routerLink="/bildung-forschung"><span class="field-number">02</span><span class="field-icon">⌕</span><h3>Forschung</h3><p>Fragen fundiert untersuchen und Erkenntnisse verständlich vermitteln.</p><span class="card-arrow">Mehr erfahren ↗</span></a>
+        <a class="field-card" routerLink="/projekte"><span class="field-number">03</span><span class="field-icon">⌘</span><h3>Entwicklung</h3><p>Ideen in tragfähige und verantwortungsvolle Lösungen überführen.</p><span class="card-arrow">Mehr erfahren ↗</span></a>
+        <a class="field-card" routerLink="/projekte"><span class="field-number">04</span><span class="field-icon">◎</span><h3>Innovation</h3><p>Neue Perspektiven eröffnen und gesellschaftlichen Fortschritt fördern.</p><span class="card-arrow">Mehr erfahren ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement-section">
+    <div class="container statement-inner"><p class="eyebrow eyebrow-light">UNSER ANSPRUCH</p><h2>Fortschritt ist dann wertvoll,<br>wenn er <em>Menschen erreicht.</em></h2><a class="button button-outline" routerLink="/vision-mission">Unsere Grundsätze <span>↗</span></a></div>
+  </section>
+
+  <section class="organization-section section-space">
+    <div class="container organization-grid">
+      <div class="organization-copy"><p class="eyebrow">KLAR STRUKTURIERT</p><h2>Verantwortung<br>gemeinsam <em>tragen.</em></h2><p>Eine verlässliche Organisation braucht transparente Zuständigkeiten, fachliche Kompetenz und Menschen, die Verantwortung übernehmen.</p><a class="text-link" routerLink="/organisation">Unsere Organisationsstruktur <span>→</span></a></div>
+      <div class="organization-list">
+        <a routerLink="/praesidium"><span>01</span><div><h3>Präsidium</h3><p>Leitung und strategische Verantwortung</p></div><b>↗</b></a>
+        <a routerLink="/ressorts"><span>02</span><div><h3>Ressorts und Fachbereiche</h3><p>Fachliche Arbeit und operative Umsetzung</p></div><b>↗</b></a>
+        <a routerLink="/team"><span>03</span><div><h3>Team und Ehrenamt</h3><p>Menschen, die Ideen Wirklichkeit werden lassen</p></div><b>↗</b></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="participate-banner"><div class="container participate-inner"><div><p class="eyebrow eyebrow-light">MITWIRKEN</p><h2>Gute Entwicklung<br>ist <em>Gemeinschaftsarbeit.</em></h2></div><a class="button button-accent" routerLink="/mitwirken">Möglichkeiten entdecken <span>↗</span></a></div></section>
+} @else if (page) {
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <p class="eyebrow"><a routerLink="/">Startseite</a> <span>/</span> GLODIN UNITED</p>
+      <h1>{{ page.title }}</h1>
+      <p class="page-intro">{{ page.intro }}</p>
+    </div>
+  </section>
+  <section class="content-section section-space">
+    <div class="container content-layout">
+      <aside class="content-aside"><p class="eyebrow">GLODIN UNITED</p><nav aria-label="Bereichsnavigation">
+        <a routerLink="/ueber-uns">Über uns</a><a routerLink="/vision-mission">Vision und Mission</a><a routerLink="/organisation">Organisation</a><a routerLink="/praesidium">Präsidium</a><a routerLink="/team">Team</a><a routerLink="/ressorts">Ressorts</a><a routerLink="/projekte">Projekte</a><a routerLink="/mitwirken">Mitwirken</a>
+      </nav></aside>
+      <article class="content-main">
+        <p class="eyebrow">UNSER SELBSTVERSTÄNDNIS</p>
+        <h2>{{ page.sectionTitle }}</h2>
+        <p class="body-copy">{{ page.sectionText }}</p>
+        @if (page.cards?.length) {
+          <div class="content-card-grid">
+            @for (card of page.cards; track trackCard($index, card)) {
+              <section class="content-card">
+                @if (card.eyebrow) { <p class="eyebrow">{{ card.eyebrow }}</p> }
+                <h3>{{ card.title }}</h3><p>{{ card.text }}</p>
+                @if (card.link) { <a class="text-link" [routerLink]="card.link">{{ card.linkLabel }} <span>→</span></a> }
+              </section>
+            }
+          </div>
+        }
+        @if (pageKey === 'contact') {
+          <a class="button button-primary contact-button" href="mailto:info@glodin-united.org">E-Mail an Glodin United <span>↗</span></a>
+        }
+        @if (pageKey === 'legal' || pageKey === 'privacy') {
+          <p class="notice"><strong>Redaktioneller Hinweis:</strong> Diese Inhalte sind Platzhalter und müssen vor Veröffentlichung rechtlich und organisatorisch geprüft sowie vervollständigt werden.</p>
+        }
+      </article>
+    </div>
+  </section>
+}

@@ -1,0 +1,71 @@
+<div class="utility-bar">
+  <div class="container utility-inner">
+    <span>United Organization for Global Development and Innovation</span>
+    <a routerLink="/kontakt">Kontakt aufnehmen <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" routerLink="/" (click)="closeMenu()" aria-label="Glodin United, Startseite">
+      <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>GLODIN UNITED</strong><small>ORGANIZATION</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" [attr.aria-expanded]="menuOpen" aria-controls="primary-navigation" (click)="menuOpen = !menuOpen">
+      <span class="sr-only">Navigation öffnen oder schließen</span>
+      <span></span><span></span>
+    </button>
+
+    <nav id="primary-navigation" class="main-nav" [class.is-open]="menuOpen" aria-label="Hauptnavigation">
+      <a routerLink="/ueber-uns" routerLinkActive="active" (click)="closeMenu()">Über uns</a>
+      <a routerLink="/organisation" routerLinkActive="active" (click)="closeMenu()">Organisation</a>
+      <a routerLink="/projekte" routerLinkActive="active" (click)="closeMenu()">Projekte</a>
+      <a routerLink="/aktuelles" routerLinkActive="active" (click)="closeMenu()">Aktuelles</a>
+      <a class="nav-cta" routerLink="/mitwirken" (click)="closeMenu()">Mitwirken <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <a class="brand brand-light" routerLink="/">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>GLODIN UNITED</strong><small>ORGANIZATION</small></span>
+      </a>
+      <p>Wissen verbinden. Entwicklung ermöglichen. Zukunft gemeinsam gestalten.</p>
+    </div>
+    <div class="footer-column">
+      <h2>Organisation</h2>
+      <a routerLink="/ueber-uns">Über uns</a>
+      <a routerLink="/praesidium">Präsidium</a>
+      <a routerLink="/team">Unser Team</a>
+      <a routerLink="/ressorts">Ressorts</a>
+    </div>
+    <div class="footer-column">
+      <h2>Engagement</h2>
+      <a routerLink="/projekte">Projekte</a>
+      <a routerLink="/bildung-forschung">Bildung und Forschung</a>
+      <a routerLink="/mitwirken">Mitwirken</a>
+      <a routerLink="/kontakt">Kontakt</a>
+    </div>
+    <div class="footer-column">
+      <h2>Informationen</h2>
+      <a routerLink="/aktuelles">Aktuelles</a>
+      <a routerLink="/impressum">Impressum</a>
+      <a routerLink="/datenschutz">Datenschutz</a>
+      <a href="mailto:info@glodin-united.org">E-Mail</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>© {{ new Date().getFullYear() }} Glodin United Organization</span>
+      <span>United Organization for Global Development and Innovation</span>
+    </div>
+  </div>
+</footer>
